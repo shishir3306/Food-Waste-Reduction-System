@@ -1,7 +1,6 @@
-build/
 target/
-exports/*
-!exports/.gitkeep
+build/
 *.class
-*.jar
-/database.properties
+.DS_Store
+.idea/
+.vscode/
