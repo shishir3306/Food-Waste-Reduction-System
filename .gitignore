@@ -1,0 +1,7 @@
+build/
+target/
+exports/*
+!exports/.gitkeep
+*.class
+*.jar
+/database.properties
